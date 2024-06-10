@@ -1,7 +1,9 @@
-1. [[Home Lab]]
 1. [[Hosts]]
-1. [[Networking]]
 1. [[Secrets]]
+1. [[nixosModules]]
+1. [[homeManagerModules]]
+1. [[Tips & Tricks]]
+
 
 ## Deploying to NixOS
 > :red_circle: **Do not deploy this flake unmodified to your machine. It won't work.**
