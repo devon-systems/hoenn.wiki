@@ -2,6 +2,7 @@
 1. [[Secrets]]
 1. [[nixosModules]]
 1. [[homeManagerModules]]
+    1. [[Hyprland]]
 1. [[Tips & Tricks]]
 
 
