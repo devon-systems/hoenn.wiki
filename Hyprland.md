@@ -76,10 +76,10 @@
 
 #### Movement
 - SUPER SHIFT + Down: Move window down.
-- SUpER SHIFT + Up: Move window up.
-- SUpER SHIFT + Left: Move window left.
-- SUpER SHIFT + Right: Move window right.
-- SUpER + Left Mouse Button: Move window.
+- SUPER SHIFT + Up: Move window up.
+- SUPER SHIFT + Left: Move window left.
+- SUPER SHIFT + Right: Move window right.
+- SUPER + Left Mouse Button: Move window.
 
 ---
 - SUPER SHIFT + J: Move window down.
