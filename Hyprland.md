@@ -1,10 +1,20 @@
+![Hyprland with cyberpunk style wallpaper.](_img/hyprland.png)
+
+## Features
+- Random wallpapers
+- Tablet mode
+    - Auto rotate
+    - Virtual keyboard
+- Default apps + theme integration
+- Slick looks
+
 ## Desktop Utilities
 - Bluetooth: [blueman](https://github.com/blueman-project/blueman).
 - Idle daemon: [swayidle](https://github.com/swaywm/swayidle).
-- Notification daemon: [mako](https://github.com/emersion/mako).
+- Notifications: [mako](https://github.com/emersion/mako).
 - Panel: [waybar](https://github.com/Alexays/Waybar).
 - Polkit: [mate-polkit](https://github.com/mate-desktop/mate-polkit).
-- Wallpaper daemon: custom wrapper around [swaybg](https://github.com/swaywm/swaybg).
+- Wallpapers: [swaybg](https://github.com/swaywm/swaybg).
 - WiFi: [network-manager-applet](https://gitlab.gnome.org/GNOME/network-manager-applet).
 
 
