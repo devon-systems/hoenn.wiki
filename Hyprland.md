@@ -1,5 +1,7 @@
 ![Hyprland with cyberpunk style wallpaper.](_img/hyprland.png)
 
+![Hyprland with fastfetch and gradiant window decorations.](_img/hyprland-2.png)
+
 ## Features
 - Random wallpapers
 - Tablet mode
